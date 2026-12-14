@@ -1553,10 +1553,10 @@ strip-ansi@^7.1.0, strip-ansi@^7.1.2:
   dependencies:
     ansi-regex "^6.2.2"
 
-stripe@23.2.0:
-  version "23.2.0"
-  resolved "https://registry.yarnpkg.com/stripe/-/stripe-23.2.0.tgz#886c3833d9287940dd7ddb0b2e5c84426c9455e9"
-  integrity sha512-0W0J4yA9qFO2rnF61v8Y62OiO2SmAR+Cv04VJaFUMpCxiq8lG5bxEYbeSMSpMDR9ofFZGd+Z/iUIgSFbOolmUw==
+stripe@23.3.0:
+  version "23.3.0"
+  resolved "https://registry.yarnpkg.com/stripe/-/stripe-23.3.0.tgz#f752bd6a37dcd54050bae7b2bbd56329178917e4"
+  integrity sha512-bRi5Ow6G0/d+S+lOhlLnpMUqg5j0ZmW/64/GO+Y37VuJghaRctpF0ypnUcC9WKlFczzyFOgZImZsEfR6PPXG6w==
 
 supports-color@11.0.0:
   version "11.0.0"
